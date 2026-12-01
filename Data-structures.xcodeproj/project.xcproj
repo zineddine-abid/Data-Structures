@@ -11,6 +11,11 @@
     ],
   },
   "files": [
+    { "path": "ArrayList.h" },
+    { "path": "ArrayList.cpp" },
+    { "path": "main.cpp" },
+    { "path": "SinglyLinkedList.h" },
+    { "path": "SinglyLinkedList.cpp" },
     {
       "kind": "group",
       "name": "Products",
