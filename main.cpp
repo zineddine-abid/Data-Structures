@@ -5,9 +5,9 @@
 
 using namespace std;
 
-// ==========================================
+//
 // INPUT FUNCTION
-// ==========================================
+//
 
 int getInput() {
     int value;
@@ -15,9 +15,9 @@ int getInput() {
     return value;
 }
 
-// ==========================================
+//
 // ARRAY LIST MENU
-// ==========================================
+//
 
 void arrayListMenu(ArrayList& arr) {
 
@@ -120,9 +120,9 @@ void arrayListMenu(ArrayList& arr) {
 }
 
 
-// ==========================================
+//
 // SINGLY LINKED LIST MENU
-// ==========================================
+//
 
 void singlyLinkedListMenu(SinglyLinkedList& list) {
 
@@ -277,9 +277,9 @@ void singlyLinkedListMenu(SinglyLinkedList& list) {
 }
 
 
-// ==========================================
+//
 // MAIN MENU
-// ==========================================
+//
 
 int main() {
 
@@ -289,13 +289,11 @@ int main() {
     int choice;
 
     do {
-        cout << "\n=====================================\n";
-        cout << "       DATA STRUCTURES PROJECT       \n";
-        cout << "=====================================\n";
+        cout << "Enter a number for each operation     \n";
         cout << "1. Array List\n";
         cout << "2. Singly Linked List\n";
         cout << "0. Exit Program\n";
-        cout << "=====================================\n";
+        
 
         cout << "Select a data structure: ";
         choice = getInput();

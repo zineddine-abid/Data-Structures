@@ -8,21 +8,27 @@ SinglyLinkedList::~SinglyLinkedList() {
     clear();    // make sure every node is freed on destruction
 }
 
+
 void SinglyLinkedList::display() const {
+
     if (head == nullptr) {
-        cout << "List is empty. head -> nullptr\n";
+        cout << "List: head -> nullptr (empty)\n";
         return;
     }
 
-    cout << "head -> ";
+    cout << "List: head -> ";
+
     Node* cur = head;
+
     while (cur != nullptr) {
         cout << "[" << cur->value << " | next] -> ";
         cur = cur->next;
     }
+
     cout << "nullptr\n";
     cout << "size: " << count << "\n";
 }
+
 
 // Linear search. O(n) time, O(1) auxiliary space.
 Node* SinglyLinkedList::search(int value) const {

@@ -23,21 +23,28 @@ void ArrayList::resize(int newCapacity) {
     capacity = newCapacity;
 }
 
+
 void ArrayList::display() const {
+
     if (count == 0) {
         cout << "Array is empty. (size 0/" << capacity << ")\n";
         return;
     }
 
-    cout << "index:  ";
+    cout << "Array: \t";
+
+    cout << " index ";
     for (int i = 0; i < count; i++) {
-        cout << "[" << i << "]  ";
+        cout << " " << i << "   ";
     }
-    cout << "\nvalue:  ";
+    cout << endl;
+    cout << "\t" << "\t value ";
     for (int i = 0; i < count; i++) {
-        cout << "[" << data[i] << "]  ";
+        cout << "[" << data[i] << "] ";
     }
-    cout << "\nsize: " << count << " / capacity: " << capacity << "\n";
+
+    cout << "\nsize: " << count
+         << " / capacity: " << capacity << "\n";
 }
 
 // Linear search. O(n) time, O(1) auxiliary space.
