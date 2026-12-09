@@ -24,6 +24,3 @@ A menu-driven C++ console application built for CSC 326. The user selects a data
 | Front / Top / Back | — | — | O(1) time, O(1) aux | O(1) time, O(1) aux |
 | size / empty / full / isEmpty | O(1) time, O(1) aux | O(1) time, O(1) aux | O(1) time, O(1) aux | O(1) time, O(1) aux |
 
-## Contributors
-
-- [Add team member names here]
