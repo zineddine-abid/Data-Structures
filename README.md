@@ -1,6 +1,6 @@
 # Data Structure Visualizer
 
-A menu-driven C++ console application built for CSC 326. The user selects a data structure, performs an operation, and sees the structure's state **before** and **after** the change — including indexes, links, head/top/front/rear, and empty/full conditions.
+A menu-driven C++ console application. The user selects a data structure, performs an operation, and sees the structure's state **before** and **after** the change — including indexes, links, head/top/front/rear, and empty/full conditions.
 
 ## Complexity Summary
 
